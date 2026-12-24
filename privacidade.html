@@ -26,7 +26,7 @@
 
 <main class="policy">
   <div class="policy-head">
-    <span class="eyebrow">Última atualização: 13 de dezembro de 2026</span>
+    <span class="eyebrow">Última atualização: 24 de dezembro de 2026</span>
     <h1>Política de Privacidade do Metas.</h1>
     <p>Esta política explica como o aplicativo <strong>Metas</strong> (pacote <code>com.rafaj.appgoal</code>), desenvolvido por <strong>R. Cassiano de Souza Desenvolvimento de Software LTDA</strong> (BRWNTECH), trata suas informações. Ela segue a Lei Geral de Proteção de Dados (Lei nº 13.709/2018, LGPD).</p>
   </div>
@@ -36,8 +36,9 @@
     <h2>1. Resumo</h2>
     <ul>
       <li>Não há cadastro nem login.</li>
-      <li>Não temos servidor: suas metas não são enviadas para nós.</li>
-      <li>Não há anúncios nem ferramentas de rastreamento ou análise de uso.</li>
+      <li>Suas metas, anotações e vídeos não são enviados para nós.</li>
+      <li>Contamos alguns passos do uso do app, sem seu nome e sem o conteúdo das metas. Você pode desligar (<a href="#uso">seção 7</a>).</li>
+      <li>O app não mostra anúncios.</li>
       <li>Não vendemos nem compartilhamos dados para fins de publicidade.</li>
     </ul>
   </section>
@@ -47,12 +48,13 @@
     <p>O app armazena localmente, apenas para funcionar:</p>
     <ul>
       <li>metas, anotações, horários e dias de repetição;</li>
-      <li>histórico de metas concluídas;</li>
+      <li>histórico de metas concluídas e dias de folga;</li>
+      <li>passos das metas, áreas da vida e suas revisões semanais;</li>
       <li>preferências, como o tema claro ou escuro;</li>
       <li>vídeos de motivação que você gravar ou escolher;</li>
       <li>a informação de que o plano Pro está ativo.</li>
     </ul>
-    <p>Não temos acesso a nenhum desses dados.</p>
+    <p>Não temos acesso ao conteúdo desses dados.</p>
   </section>
 
   <section>
@@ -67,7 +69,7 @@
           <tr><td>Alarmes e lembretes</td><td>Tocar o lembrete no horário exato escolhido.</td></tr>
           <tr><td>Câmera e microfone</td><td>Gravar o vídeo de motivação, somente quando você pedir.</td></tr>
           <tr><td>Arquivos e mídia</td><td>Ler o vídeo que você escolher e, em versões antigas do Android, permitir a gravação.</td></tr>
-          <tr><td>Internet</td><td>Comunicação com o Google Play para compras.</td></tr>
+          <tr><td>Internet</td><td>Comunicação com o Google Play para compras e avisos de versão nova, e envio dos dados de uso da seção 7.</td></tr>
         </tbody>
       </table>
     </div>
@@ -82,39 +84,66 @@
   </section>
 
   <section>
-    <h2>5. Backup do Android</h2>
+    <h2>5. Backup em arquivo</h2>
+    <p>Em Ajustes você pode exportar um arquivo com metas, histórico e revisões para a pasta que escolher, e importá-lo depois. O arquivo é seu: o app não o envia a lugar nenhum. Ele não é criptografado, então guarde-o em um lugar seguro. Vídeos não são incluídos.</p>
+  </section>
+
+  <section>
+    <h2>6. Backup do Android</h2>
     <p>Se o backup estiver ativado no seu aparelho, o Android pode copiar dados do app para a sua conta Google. Essa cópia é controlada por você e pelo Google, e nós não temos acesso a ela. Você pode desativar o backup nas configurações do Android.</p>
+  </section>
+
+  <section id="uso">
+    <h2>7. Dados de uso</h2>
+    <p>A partir da versão 1.1.0, o app conta estes passos, para sabermos onde as pessoas têm dificuldade e melhorarmos o Metas:</p>
+    <ul>
+      <li>abrir o app (no máximo uma vez por dia);</li>
+      <li>terminar a introdução;</li>
+      <li>criar a primeira meta;</li>
+      <li>permitir notificações;</li>
+      <li>concluir uma meta;</li>
+      <li>ver a tela do Pro;</li>
+      <li>comprar o Pro.</li>
+    </ul>
+    <p>Com cada passo vão apenas a data e a hora, a versão do app e um código aleatório criado na instalação. O código serve para ligar os passos de uma mesma instalação. Ele não contém seu nome, e-mail, telefone ou identificador de publicidade.</p>
+    <p><strong>Nunca enviamos</strong> o nome das metas, anotações, horários, revisões ou vídeos.</p>
+    <ul>
+      <li><strong>Escolha:</strong> o app avisa antes de enviar qualquer passo. Você pode não participar nesse aviso ou desligar depois em <strong>Ajustes &gt; Dados de uso</strong>. Ao desligar, o envio para e o código é apagado do aparelho.</li>
+      <li><strong>Quem processa:</strong> usamos o PostHog, que guarda os dados em servidores na União Europeia em nosso nome. O endereço IP, necessário para a conexão, não é guardado com os passos. <a href="https://posthog.com/privacy" target="_blank" rel="noopener">Política do PostHog</a>.</li>
+      <li><strong>Uso:</strong> apenas estatística e melhoria do app. Não vendemos esses dados nem os usamos para publicidade.</li>
+    </ul>
   </section>
 
   <section id="exclusao" class="highlight">
     <span class="eyebrow">Exclusão de dados</span>
-    <h2>6. Por quanto tempo os dados ficam e como apagar</h2>
-    <p>Os dados ficam no aparelho até você apagá-los. Você pode:</p>
+    <h2>8. Por quanto tempo os dados ficam e como apagar</h2>
+    <p>As metas e os demais dados da seção 2 ficam no aparelho até você apagá-los. Você pode:</p>
     <ul>
       <li>excluir uma meta ou remover um vídeo dentro do app;</li>
       <li>limpar os dados do app nas configurações do Android;</li>
       <li>desinstalar o app.</li>
     </ul>
+    <p>Os dados de uso já enviados ficam guardados no PostHog por até 1 ano e depois são apagados. Para pedir a exclusão, escreva para o contato abaixo informando a data aproximada da instalação. Como eles não têm seu nome, talvez não seja possível localizar quais são seus.</p>
     <p>Desinstalar o app não cancela assinaturas. Cancele em <strong>Google Play &gt; Pagamentos e assinaturas &gt; Assinaturas</strong>.</p>
   </section>
 
   <section>
-    <h2>7. Seus direitos</h2>
-    <p>A LGPD garante a você, entre outros, o direito de confirmar o tratamento, acessar, corrigir e excluir seus dados pessoais. Como os dados do app ficam no seu aparelho, você mesmo exerce esses direitos por ele. Para dúvidas ou pedidos sobre dados de compras ou mensagens enviadas ao suporte, fale conosco pelo contato abaixo.</p>
+    <h2>9. Seus direitos</h2>
+    <p>A LGPD garante a você, entre outros, o direito de confirmar o tratamento, acessar, corrigir e excluir seus dados pessoais. As metas ficam no seu aparelho, então você mesmo exerce esses direitos por ele. Para dúvidas ou pedidos sobre dados de uso, dados de compras ou mensagens enviadas ao suporte, fale conosco pelo contato abaixo.</p>
   </section>
 
   <section>
-    <h2>8. Crianças</h2>
+    <h2>10. Crianças</h2>
     <p>O Metas não é direcionado a crianças menores de 13 anos e não coleta dados delas intencionalmente.</p>
   </section>
 
   <section>
-    <h2>9. Mudanças nesta política</h2>
+    <h2>11. Mudanças nesta política</h2>
     <p>Podemos atualizar este texto quando o app mudar. A data no topo indica a versão mais recente.</p>
   </section>
 
   <section>
-    <h2>10. Contato</h2>
+    <h2>12. Contato</h2>
     <p><strong>R. Cassiano de Souza Desenvolvimento de Software LTDA</strong> (BRWNTECH)<br>
     CNPJ 63.299.599/0001-26<br>
     E-mail: <a href="mailto:brownapp30011@gmail.com"><strong>brownapp30011@gmail.com</strong></a></p>
